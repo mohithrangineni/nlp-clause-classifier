@@ -1,0 +1,121 @@
+clause_id,text,label
+fees-05,A fee of $25 is charged for each paper statement requested by the borrower.,fees_charges
+fees-08,An annual service fee of $150 is payable on each anniversary of the loan.,fees_charges
+inte-05,Interest is charged at 4.9% per year and is payable monthly in arrears.,interest_rate
+fees-16,A fee of $150 applies to payments made by cheque rather than by direct debit.,fees_charges
+repa-07,The borrower may repay the full outstanding balance early by giving 7 days notice.,repayment
+defa-05,"On default, the lender may suspend further drawdowns until the default is cured.",default_termination
+defa-14,The lender may terminate the agreement if the security is no longer adequate.,default_termination
+inte-11,"The lender may change the variable interest rate, currently 6.75%, with 30 days notice.",interest_rate
+fees-01,A one-off arrangement fee of $250 is payable when the loan is set up.,fees_charges
+disc-08,The borrower will be told if their personal data is involved in a security incident.,disclosure_privacy
+inte-19,Interest accrues at 5.25% per annum from the date the funds are drawn down.,interest_rate
+defa-03,The lender may terminate this agreement by giving 24 days written notice.,default_termination
+inte-12,No interest is charged during the first 36 days; thereafter interest accrues at 5.25% per year.,interest_rate
+repa-17,Repayments will continue until the outstanding balance and interest are paid in full.,repayment
+coll-10,The collateral will be released when the loan is repaid in full.,collateral
+coll-12,Any proceeds from selling the collateral will be applied to the outstanding balance.,collateral
+disc-10,The lender's privacy notice explains how personal data is used and the borrower's rights.,disclosure_privacy
+inte-01,The annual interest rate on this synthetic loan is 9.99% fixed for the first 3 months.,interest_rate
+coll-09,The lender may take possession of the collateral if the loan is in default.,collateral
+disc-05,Credit reference agencies may be consulted when the application is assessed.,disclosure_privacy
+defa-06,The borrower may terminate the agreement early by repaying the full balance.,default_termination
+fees-06,"If a direct debit fails, a failed payment fee of $25 will be charged.",fees_charges
+repa-12,The minimum monthly repayment is the amount shown on the monthly statement.,repayment
+defa-11,"On termination, all amounts outstanding become immediately due and payable.",default_termination
+fees-03,The monthly account maintenance fee is $99 and is charged on the first of each month.,fees_charges
+inte-13,The interest rate is capped at 3.5% per year for the life of this synthetic loan.,interest_rate
+inte-16,Interest is payable at 4.9% per annum in monthly instalments together with principal.,interest_rate
+disc-15,Call recordings may be kept for training and for resolving disputes about the account.,disclosure_privacy
+defa-17,"If the borrower dies, the outstanding balance becomes payable from their estate.",default_termination
+coll-18,The borrower agrees to sign any document needed to perfect the lender's security.,collateral
+repa-05,"The loan term is 3 months, with the final repayment due on the maturity date.",repayment
+defa-19,Breach of any term of this agreement may be treated as a default by the lender.,default_termination
+repa-03,The borrower may make extra repayments at any time without an early repayment charge.,repayment
+coll-17,The security interest continues until all amounts under the agreement are paid.,collateral
+fees-17,"The account fee of $25 per month is waived while the balance is above $5,000.",fees_charges
+disc-11,The borrower must tell the lender promptly if their contact details change.,disclosure_privacy
+repa-11,"Repayments are applied first to any fees, then to interest, then to principal.",repayment
+fees-14,The lender may vary the fees in this section by giving 30 days written notice.,fees_charges
+disc-19,A data protection officer can be contacted using the details in the privacy notice.,disclosure_privacy
+inte-10,Interest will be calculated at 4.9% per annum on the daily outstanding balance.,interest_rate
+repa-14,The borrower must maintain sufficient funds for each scheduled repayment.,repayment
+repa-06,Repayments must be received by the due date; late payments may attract a fee.,repayment
+defa-10,The lender will give 36 days to remedy a default before taking further action.,default_termination
+repa-09,"If a repayment date falls on a weekend, the payment will be taken on the next working day.",repayment
+coll-19,The collateral may not be moved outside the country without the lender's consent.,collateral
+coll-06,"If the collateral is damaged, the borrower must notify the lender within 7 days.",collateral
+inte-06,The fixed interest rate of 4.9% applies until the loan is repaid in full.,interest_rate
+coll-11,The borrower must keep the collateral in good repair throughout the term.,collateral
+defa-09,The agreement ends automatically if the borrower becomes insolvent.,default_termination
+repa-20,The repayment schedule in the annex shows 60 monthly instalments of equal amount.,repayment
+fees-10,Charges for optional services are listed in the tariff and are payable monthly.,fees_charges
+repa-16,The first repayment is due 36 days after the loan funds are paid out.,repayment
+inte-17,"The rate of interest is 9.99% per year, fixed, and will not change during the term.",interest_rate
+defa-07,"If the borrower provides false information, the lender may treat the loan as in default.",default_termination
+repa-15,Overpayments of more than $500 in a month will reduce the remaining loan term.,repayment
+disc-14,The lender will disclose information to regulators where it is legally required to do so.,disclosure_privacy
+inte-08,Interest on overdue amounts accrues at 12.5% per year until paid.,interest_rate
+fees-04,An early repayment charge of 5.25% of the amount repaid early may apply.,fees_charges
+defa-13,Repeated late payments over 24 months may be treated as an event of default.,default_termination
+defa-08,"After default, the lender may take steps to recover the debt, including legal action.",default_termination
+coll-04,The borrower must not sell or dispose of the collateral without the lender's consent.,collateral
+repa-08,Monthly repayments will be collected automatically on the agreed payment date.,repayment
+inte-20,The borrower agrees to pay interest at 5.25% per year on any amount outstanding.,interest_rate
+coll-16,"If the value of the collateral falls, the lender may ask for additional security.",collateral
+disc-01,The lender will collect personal data only as needed to administer this account.,disclosure_privacy
+inte-09,The annual percentage rate for this synthetic account is 6.75% including standard charges.,interest_rate
+inte-14,Interest at 3.5% per year is added to the balance on the last day of each month.,interest_rate
+coll-05,The lender may inspect the collateral on reasonable notice during the loan term.,collateral
+inte-04,"After the introductory period, the interest rate will adjust to 6.75% plus the reference rate.",interest_rate
+inte-18,"If the reference rate rises, the interest rate, now 12.5%, will rise by the same amount.",interest_rate
+repa-19,Missed repayments will be added to the balance and interest will accrue on them.,repayment
+disc-18,The lender will not use the borrower's data for purposes unrelated to this agreement.,disclosure_privacy
+inte-07,A variable interest rate starting at 6.75% may increase or decrease each quarter.,interest_rate
+defa-18,The lender may close the account after 12 months of inactivity with written notice.,default_termination
+disc-12,Data may be transferred outside the country only with appropriate safeguards in place.,disclosure_privacy
+coll-15,The collateral is valued at $99 for the purposes of this synthetic agreement.,collateral
+fees-15,No fee is charged for the first replacement card; later replacements cost $99 each.,fees_charges
+fees-11,A valuation fee of $150 is payable before the security is assessed.,fees_charges
+coll-01,The loan is secured by a charge over the property described in the schedule.,collateral
+fees-07,The lender may charge a fee of $250 for providing a copy of the agreement.,fees_charges
+coll-02,The borrower grants the lender a security interest in the vehicle identified here.,collateral
+defa-02,"On default, the lender may demand immediate repayment of the full outstanding balance.",default_termination
+disc-17,"Aggregated, anonymised data may be used to improve the lender's services.",disclosure_privacy
+defa-20,"On termination, the borrower must return any cards and destroy any cheques issued.",default_termination
+coll-14,The borrower must not create any further charge over the collateral without consent.,collateral
+fees-02,A late payment fee of $35 applies if a repayment is more than 7 days overdue.,fees_charges
+fees-19,Fees are added to the outstanding balance and interest accrues on them at the loan rate.,fees_charges
+fees-09,A fee of $50 applies for changing the repayment date more than once per year.,fees_charges
+disc-02,Personal data will not be shared with third parties except as described in the privacy notice.,disclosure_privacy
+fees-18,A fee of $99 is payable for each reminder letter sent after a missed payment.,fees_charges
+defa-16,Either party may end the agreement early by giving written notice as set out here.,default_termination
+repa-13,A repayment holiday of up to 3 months may be agreed in writing in advance.,repayment
+disc-13,The borrower has the right to ask for inaccurate personal data to be corrected.,disclosure_privacy
+fees-20,The total fees payable under this synthetic agreement are capped at $35 per year.,fees_charges
+defa-04,Failure to pay any amount when due is an event of default under this agreement.,default_termination
+disc-06,The borrower consents to the lender sharing data with its service providers for account administration.,disclosure_privacy
+repa-18,The borrower may increase the monthly repayment amount at any time on request.,repayment
+repa-10,The borrower can change the repayment date once per year by contacting the lender.,repayment
+disc-16,The borrower may withdraw consent for marketing at any time without affecting the loan.,disclosure_privacy
+inte-02,Interest accrues daily on the outstanding balance at a variable rate of 5.25% per year.,interest_rate
+fees-13,A fee of $35 is charged if the account goes over its agreed limit.,fees_charges
+repa-02,Repayments are due on the 5th of each month by direct debit from the nominated account.,repayment
+inte-03,"The borrower will pay interest at 9.99% per annum, calculated on a 365-day year.",interest_rate
+repa-04,Each monthly repayment covers interest first and then reduces the principal balance.,repayment
+disc-04,The lender will keep the borrower's information secure and will not sell it.,disclosure_privacy
+coll-20,"On full repayment, the lender will discharge the security over the collateral.",collateral
+coll-08,The borrower warrants that they own the collateral free of other charges.,collateral
+disc-09,Marketing messages will only be sent if the borrower has opted in to receive them.,disclosure_privacy
+defa-15,Default interest may be charged on overdue amounts until they are paid in full.,default_termination
+coll-07,The security created by this agreement covers the loan and all interest and fees.,collateral
+coll-03,The collateral must be insured at all times for its full replacement value.,collateral
+disc-20,The borrower will receive a copy of this agreement and the privacy notice before signing.,disclosure_privacy
+repa-01,The borrower will repay the loan in 60 equal monthly instalments starting next month.,repayment
+defa-01,"If the borrower misses 24 consecutive repayments, the loan is in default.",default_termination
+defa-12,The borrower must notify the lender immediately if they cannot make a repayment.,default_termination
+disc-07,"Personal data will be retained for 60 years after the account closes, then deleted.",disclosure_privacy
+inte-15,The promotional interest rate of 5.25% ends after 60 months and then the standard rate applies.,interest_rate
+coll-13,The lender may register its security interest in the collateral with the relevant authority.,collateral
+fees-12,The borrower will pay a fee of $75 for each additional card issued on the account.,fees_charges
+disc-03,The borrower may request a copy of the personal data held about them at any time.,disclosure_privacy

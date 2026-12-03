@@ -1,0 +1,9 @@
+# Optional — ONLY for the FinBERT / Longformer path in src/finbert.py.
+# NOT required for the default baseline, the tests, or the Streamlit demo.
+# Needs a large model download (~400 MB for FinBERT) and ideally a GPU.
+-r requirements.txt
+torch>=2.0
+transformers>=4.35
+peft>=0.7
+accelerate>=0.25
+datasets>=2.14
